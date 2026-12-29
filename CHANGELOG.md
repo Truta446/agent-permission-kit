@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+- Added a runnable AI SDK tool example that returns the guard's refusal reason (#9).
+
 ## [0.2.0] - 2026-10-15
 
 ### Added
