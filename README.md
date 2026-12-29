@@ -278,6 +278,8 @@ await generateText({ model, tools, prompt, toolApproval: toolApproval(guard) });
 // allow → approved, deny → denied, require_approval → user-approval
 ```
 
+To return the refusal reason as the tool output, see the [AI SDK example](examples/ai-sdk). It invokes the tool locally without an API key.
+
 **OpenAI Agents JS** (`needsApproval` + `execute`):
 
 ```ts

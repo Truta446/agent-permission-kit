@@ -137,7 +137,7 @@
     "lint": "biome check .",
     "lint:fix": "biome check --write .",
     "check:package": "publint --strict && env -u npm_config_dry_run attw --pack .",
-    "examples": "node examples/basic/index.ts && node examples/conditional-rules/index.ts && node examples/human-approval/index.ts && node examples/mcp-server/client.ts",
+    "examples": "node examples/basic/index.ts && node examples/conditional-rules/index.ts && node examples/human-approval/index.ts && node examples/mcp-server/client.ts && node examples/ai-sdk/index.ts",
     "prepublishOnly": "pnpm run lint && pnpm run typecheck && pnpm run test && pnpm run build && pnpm run check:package",
     "bench": "pnpm build && node bench/index.ts"
   },
